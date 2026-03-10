@@ -1,0 +1,37 @@
+# Xcode
+#
+# gitignore contributors: switch to the more complete Xcode gitignore template
+# if you want to include build artifacts and other local files.
+# https://github.com/github/gitignore/blob/main/Swift.gitignore
+
+# Build artifacts
+build/
+DerivedData/
+
+# Personal settings
+xcuserdata/
+
+# Architecture snapshots
+*.xcworkspace/contents.xcworkspacedata
+*.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+
+# Log files
+*.log
+
+# External dependencies
+# Carthage
+# Carthage/Build/
+
+# Accidental additions
+.DS_Store
+
+# CocoaPods
+# Pods/
+# Podfile.lock
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# plan and brain docs (if you don't want them in repo)
+# plan/

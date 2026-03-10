@@ -1,0 +1,430 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0537E81B7704FED63AF650B4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D30C687ED452A92085632463 /* ContentView.swift */; };
+		2EB7FD1A6B32AD9A79D81AC7 /* DeletionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC2A090F46786F128CA17C99 /* DeletionManager.swift */; };
+		6F95B0448538A5C71692D881 /* PhotoMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3578B1BD9C6846FDF9033A4 /* PhotoMonitor.swift */; };
+		A1D5422D95208CBB72A78780 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1A828BF3ECAF4C7B84314E2 /* Assets.xcassets */; };
+		A8A28AA4FE90A4F0EF97FC8B /* PhotoRemoverTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 115F9D7A6F15F266346E55A5 /* PhotoRemoverTests.swift */; };
+		DF8FA7329B61EB14D16BAA38 /* PhotoRemoverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C562C1CA1E29EA96C691960 /* PhotoRemoverApp.swift */; };
+		ECE63CF69BAF7C19E260928E /* MLService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FED9C99A2CA8686D53ED216 /* MLService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6ED954D344FEFA4B345B14AE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BE13A3E0ABE451B85D9B6845 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 84534EF7E8156B6103C76A93;
+			remoteInfo = PhotoRemover;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		115F9D7A6F15F266346E55A5 /* PhotoRemoverTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoRemoverTests.swift; sourceTree = "<group>"; };
+		24FE4DF39CC57D06FBE1C8BE /* PhotoRemover.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PhotoRemover.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D4AEF9E88A1BF61282847AB /* PhotoRemoverTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PhotoRemoverTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C562C1CA1E29EA96C691960 /* PhotoRemoverApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoRemoverApp.swift; sourceTree = "<group>"; };
+		4FED9C99A2CA8686D53ED216 /* MLService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MLService.swift; sourceTree = "<group>"; };
+		A1A828BF3ECAF4C7B84314E2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AC2A090F46786F128CA17C99 /* DeletionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeletionManager.swift; sourceTree = "<group>"; };
+		D30C687ED452A92085632463 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D3578B1BD9C6846FDF9033A4 /* PhotoMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoMonitor.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		15F431E3D1829528E61ED9D8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				24FE4DF39CC57D06FBE1C8BE /* PhotoRemover.app */,
+				3D4AEF9E88A1BF61282847AB /* PhotoRemoverTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		96A58A71648E8B45A7C5DE1D = {
+			isa = PBXGroup;
+			children = (
+				E65118AF72B82A855DF41ECC /* PhotoRemover */,
+				D47B797AA798271E54F9C8AC /* Tests */,
+				15F431E3D1829528E61ED9D8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D47B797AA798271E54F9C8AC /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				115F9D7A6F15F266346E55A5 /* PhotoRemoverTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		E65118AF72B82A855DF41ECC /* PhotoRemover */ = {
+			isa = PBXGroup;
+			children = (
+				A1A828BF3ECAF4C7B84314E2 /* Assets.xcassets */,
+				D30C687ED452A92085632463 /* ContentView.swift */,
+				AC2A090F46786F128CA17C99 /* DeletionManager.swift */,
+				4FED9C99A2CA8686D53ED216 /* MLService.swift */,
+				D3578B1BD9C6846FDF9033A4 /* PhotoMonitor.swift */,
+				4C562C1CA1E29EA96C691960 /* PhotoRemoverApp.swift */,
+			);
+			path = PhotoRemover;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		84534EF7E8156B6103C76A93 /* PhotoRemover */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D6088704BADFFF1B3CDF9E61 /* Build configuration list for PBXNativeTarget "PhotoRemover" */;
+			buildPhases = (
+				C5D7B4FB78B8BB2E8D945C4D /* Sources */,
+				486845AE682935D3C5AC8120 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PhotoRemover;
+			packageProductDependencies = (
+			);
+			productName = PhotoRemover;
+			productReference = 24FE4DF39CC57D06FBE1C8BE /* PhotoRemover.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A6AFC8077EAAF6379ED9C06A /* PhotoRemoverTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7E0E8B63BC79E2C559941F22 /* Build configuration list for PBXNativeTarget "PhotoRemoverTests" */;
+			buildPhases = (
+				856353DAC7F6C8447AC43058 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2241656C4F47DA709CF64062 /* PBXTargetDependency */,
+			);
+			name = PhotoRemoverTests;
+			packageProductDependencies = (
+			);
+			productName = PhotoRemoverTests;
+			productReference = 3D4AEF9E88A1BF61282847AB /* PhotoRemoverTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BE13A3E0ABE451B85D9B6845 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					84534EF7E8156B6103C76A93 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 22C4FB10C4135DD08664D250 /* Build configuration list for PBXProject "PhotoRemover" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 96A58A71648E8B45A7C5DE1D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 15F431E3D1829528E61ED9D8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				84534EF7E8156B6103C76A93 /* PhotoRemover */,
+				A6AFC8077EAAF6379ED9C06A /* PhotoRemoverTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		486845AE682935D3C5AC8120 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1D5422D95208CBB72A78780 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		856353DAC7F6C8447AC43058 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A8A28AA4FE90A4F0EF97FC8B /* PhotoRemoverTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C5D7B4FB78B8BB2E8D945C4D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0537E81B7704FED63AF650B4 /* ContentView.swift in Sources */,
+				2EB7FD1A6B32AD9A79D81AC7 /* DeletionManager.swift in Sources */,
+				ECE63CF69BAF7C19E260928E /* MLService.swift in Sources */,
+				6F95B0448538A5C71692D881 /* PhotoMonitor.swift in Sources */,
+				DF8FA7329B61EB14D16BAA38 /* PhotoRemoverApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2241656C4F47DA709CF64062 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 84534EF7E8156B6103C76A93 /* PhotoRemover */;
+			targetProxy = 6ED954D344FEFA4B345B14AE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		03E377FB7D864EF83D974AFC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.eeshan.PhotoRemoverTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhotoRemover.app/PhotoRemover";
+			};
+			name = Debug;
+		};
+		197EC4C8352E23E3FD746247 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PhotoRemover/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eeshan.PhotoRemover;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4DBC28EAA2E67E60A15EDDC3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.eeshan.PhotoRemoverTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhotoRemover.app/PhotoRemover";
+			};
+			name = Release;
+		};
+		81C23D017979346FC2455D8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8FD15602945EA1081D7DA2E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PhotoRemover/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eeshan.PhotoRemover;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DB3CBAE0BFFD0C8A8B211D3B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		22C4FB10C4135DD08664D250 /* Build configuration list for PBXProject "PhotoRemover" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB3CBAE0BFFD0C8A8B211D3B /* Debug */,
+				81C23D017979346FC2455D8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7E0E8B63BC79E2C559941F22 /* Build configuration list for PBXNativeTarget "PhotoRemoverTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03E377FB7D864EF83D974AFC /* Debug */,
+				4DBC28EAA2E67E60A15EDDC3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D6088704BADFFF1B3CDF9E61 /* Build configuration list for PBXNativeTarget "PhotoRemover" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FD15602945EA1081D7DA2E2 /* Debug */,
+				197EC4C8352E23E3FD746247 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BE13A3E0ABE451B85D9B6845 /* Project object */;
+}
